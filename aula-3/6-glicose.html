@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Glicose</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Glicose</h1>
+
+            <p>Medir a Glicose no sangue:</p>
+
+            <label for="txtCaixadeTexto">glicose:</label><input type="number" id="txtGlicose">
+
+           
+
+            <button onclick="botao_click()">Botão</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var glicoseTexTo = document.getElementById("txtGlicose").value;
+
+            var glicose = parseInt(glicoseTexTo);
+
+            var mensagem = "";
+
+            if (glicose <= 100) {
+                mensagem = "Normal";
+            }
+            else if (glicose > 100 && glicose <= 140) {
+                mensagem = "Elevado";
+            }
+            else if (glicose > 140) {
+                mensagem = "Diabetes";
+            }
+
+            alert(mensagem);
+        }
+
+    </script>
+
+</body>
+</html>
